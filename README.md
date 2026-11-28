@@ -1,58 +1,28 @@
-# Portafolio Concept Art — Omar Josué Tovar
+# Portafolio Concept Art — modo local sin servidor
 
-Sitio multipágina construido con HTML5, CSS3 y JavaScript Vanilla (módulos ES). Los datos iniciales se cargan desde JSON y la capa de servicios permite cambiar posteriormente a API REST.
+## Abrir el proyecto
+1. Descomprime la carpeta completa.
+2. Abre `index.html` con doble clic.
+3. Navega a Work, About y Contact desde el menú.
 
-## Ejecutar localmente
+Esta versión está adaptada para ejecutarse directamente con `file://`: no utiliza módulos ES, `fetch()` ni lecturas de JSON en tiempo de ejecución. Los datos locales se cargan desde `data/local-data.js`, un script clásico que el navegador sí puede abrir desde disco.
 
-No abras los HTML con `file://`: `fetch()` y los módulos ES requieren un servidor HTTP.
+## Agregar o editar proyectos
+Edita `data/local-data.js`. Busca `"projects"` y agrega objetos al arreglo. Conserva comas entre objetos y usa comillas dobles para las propiedades y textos. Las URL públicas de Supabase Storage pueden pegarse directamente en `cover` y `gallery`.
 
-Desde la carpeta raíz del proyecto:
+Ejemplo de imagen: `https://TU-PROYECTO.supabase.co/storage/v1/object/public/Proyectos/mi-render.jpg`
 
-```bash
-python -m http.server 8000
-```
+`data/projects.json` se conserva como copia de datos en formato JSON para futuras integraciones con API/hosting, pero el navegador no puede leer ese archivo con `fetch()` cuando se abre con `file://`. Para el modo local, la fuente activa es `data/local-data.js`.
 
-Abre `http://localhost:8000`.
+## Supabase
+Las imágenes públicas de Supabase Storage se cargan como imágenes remotas mediante `img src`; no hace falta conectar una API para mostrarlas. El bucket debe permitir lectura pública o utilizar URLs firmadas vigentes. Nunca coloques claves `service_role` en archivos del frontend.
 
-## Páginas
-- `index.html`: home / estudio interactivo.
-- `pages/work.html`: proyectos, filtros y modal de detalle.
-- `pages/about.html`: perfil, habilidades y herramientas.
-- `pages/contact.html`: formulario validado y enlaces.
+## Arquitectura
+- `data/local-data.js`: datos locales compatibles con `file://`.
+- `js/shared.js`: componentes y utilidades reutilizables.
+- `js/pages/*.js`: lógica específica de cada página.
+- `css/*.css`: estilos compartidos y por página.
+- `data/*.json`: placeholders JSON conservados para futura integración dinámica.
 
-## Datos de prueba
-- `data/projects.json`
-- `data/profile.json`
-- `data/categories.json`
-- `data/logo.json`
-- `data/navigation.json`
-
-Los textos, enlaces, imágenes y datos del perfil son placeholders. Sustitúyelos por contenido propio antes de publicar. El correo `hola@ejemplo.com` y los enlaces sociales son demostrativos.
-
-## Cambiar JSON por API
-En `js/services/api.js`, cambia:
-
-```js
-DATA_SOURCE: "json"
-```
-
-por:
-
-```js
-DATA_SOURCE: "api"
-```
-
-Actualiza `BASE_URL` y los endpoints usados en `project-service.js`, `profile-service.js` y `logo-service.js`. Mantén el contrato de datos que consumen las páginas o adapta el mapeo dentro de cada servicio.
-
-## Formulario
-El formulario valida los campos y prepara un `mailto:` como fallback. Para recepción real, conecta un endpoint seguro en `js/pages/contact.js` con `api.post("/contact", payload)`. No coloques secretos ni claves privadas en JavaScript del navegador.
-
-## Tipografías
-Consulta `assets/fonts/README.txt`. Se han preparado las referencias CSS para Play Bold, Pixelion, Megapixel y Punto Bold. Añade los archivos de fuente licenciados para activar las tipografías exactas.
-
-## Personalización recomendada
-1. Reemplaza las ilustraciones SVG de `assets/images/` por tus piezas finales.
-2. Sustituye el retrato placeholder.
-3. Actualiza `data/projects.json` y `data/profile.json`.
-4. Actualiza correo, ArtStation y redes en `data/profile.json` y `js/components/header.js`.
-5. Revisa textos, años y categorías.
+## Limitación importante
+No es posible cargar automáticamente un archivo `.json` local usando `fetch()` desde `file://` en los navegadores modernos. Por eso esta versión usa un archivo JavaScript de datos. Si más adelante se publica en un hosting, se puede volver a activar la lectura de JSON/API mediante un servicio.

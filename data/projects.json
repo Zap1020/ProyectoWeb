@@ -5,11 +5,10 @@
     "category": "Environment Design",
     "shortDescription": "Un refugio al borde de un mundo desconocido.",
     "description": "Exploración de un asentamiento remoto construido entre formaciones rocosas. Proyecto placeholder para sustituir por una descripción real del proceso, narrativa y decisiones de diseño.",
-    "cover": "assets/images/project-outpost.svg",
-    "coverAlt": "Ilustración conceptual de un puesto avanzado fantástico",
+    "cover": "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/7Aguila5002.jpg",
+    "coverAlt": "Imagen del proyecto The Last Outpost",
     "gallery": [
-      "assets/images/project-outpost.svg",
-      "assets/images/project-forest.svg"
+      "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/7Aguila5002.jpg"
     ],
     "tools": [
       "Photoshop",
