@@ -1,0 +1,9 @@
+{
+  "name": "Omar Tovar",
+  "mark": "OT",
+  "primary": "assets/icons/logo.svg",
+  "variants": {
+    "light": "assets/icons/logo-light.svg",
+    "dark": "assets/icons/logo.svg"
+  }
+}

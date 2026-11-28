@@ -1,0 +1,17 @@
+:root {
+  --purple: #a890d9;
+  --gray: #959595;
+  --white: #f5f5f5;
+  --blue: #5170fc;
+  --ink: #20162f;
+  --ink-soft: #302443;
+  --paper: #f2edf8;
+  --muted: #b9b0c7;
+  --line: rgba(245,245,245,.16);
+  --shadow: 8px 8px 0 rgba(10,7,18,.45);
+  --font-display: "Play Bold", "Trebuchet MS", sans-serif;
+  --font-pixel: "Pixelion", "Courier New", monospace;
+  --font-body: "Megapixel", Arial, sans-serif;
+  --font-accent: "Punto Bold", "Trebuchet MS", sans-serif;
+  --content-width: 1180px;
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "label": "Work",
+    "href": "pages/work.html"
+  },
+  {
+    "label": "About",
+    "href": "pages/about.html"
+  },
+  {
+    "label": "Contact",
+    "href": "pages/contact.html"
+  }
+]

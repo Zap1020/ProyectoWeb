@@ -1,0 +1,42 @@
+{
+  "name": "Omar Josué Tovar Trujillo",
+  "role": "Concept Artist",
+  "headline": "Construyo mundos a través de imágenes.",
+  "intro": "Soy Omar Josué Tovar, artista visual interesado en crear personajes, escenarios y universos con identidad propia.",
+  "bio": "Este espacio reúne exploraciones de concept art y visual development. La biografía, experiencia y especialidades de esta plantilla son contenido placeholder: reemplázalos por tu trayectoria, enfoque artístico y proceso real.",
+  "portrait": "assets/images/profile-avatar.svg",
+  "location": "México",
+  "availability": "Open to projects",
+  "skills": [
+    "Concept Art",
+    "Character Design",
+    "Environment Design",
+    "Visual Development",
+    "Worldbuilding",
+    "Illustration",
+    "Color & Lighting"
+  ],
+  "tools": [
+    "Photoshop",
+    "Blender",
+    "Procreate",
+    "Visual research"
+  ],
+  "links": [
+    {
+      "label": "ArtStation",
+      "url": "https://www.artstation.com/",
+      "external": true
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/",
+      "external": true
+    },
+    {
+      "label": "Email",
+      "url": "mailto:hola@ejemplo.com",
+      "external": false
+    }
+  ]
+}

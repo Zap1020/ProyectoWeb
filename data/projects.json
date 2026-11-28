@@ -1,0 +1,119 @@
+[
+  {
+    "id": 1,
+    "title": "The Last Outpost",
+    "category": "Environment Design",
+    "shortDescription": "Un refugio al borde de un mundo desconocido.",
+    "description": "Exploración de un asentamiento remoto construido entre formaciones rocosas. Proyecto placeholder para sustituir por una descripción real del proceso, narrativa y decisiones de diseño.",
+    "cover": "assets/images/project-outpost.svg",
+    "coverAlt": "Ilustración conceptual de un puesto avanzado fantástico",
+    "gallery": [
+      "assets/images/project-outpost.svg",
+      "assets/images/project-forest.svg"
+    ],
+    "tools": [
+      "Photoshop",
+      "Visual Development",
+      "Color Script"
+    ],
+    "year": 2026,
+    "featured": true
+  },
+  {
+    "id": 2,
+    "title": "Moss Guardian",
+    "category": "Character Design",
+    "shortDescription": "Diseño de personaje inspirado en la naturaleza.",
+    "description": "Desarrollo de silueta, lenguaje de formas y exploración de materiales para un guardián del bosque. Contenido demostrativo editable.",
+    "cover": "assets/images/project-guardian.svg",
+    "coverAlt": "Diseño conceptual de un guardián fantástico",
+    "gallery": [
+      "assets/images/project-guardian.svg",
+      "assets/images/project-creature.svg"
+    ],
+    "tools": [
+      "Character Design",
+      "Photoshop",
+      "Procreate"
+    ],
+    "year": 2026,
+    "featured": true
+  },
+  {
+    "id": 3,
+    "title": "Forgotten Valley",
+    "category": "Visual Development",
+    "shortDescription": "Una atmósfera entre la calma y el misterio.",
+    "description": "Estudio de composición, iluminación y atmósfera para un escenario narrativo. Sustituir con imágenes finales y proceso real.",
+    "cover": "assets/images/project-forest.svg",
+    "coverAlt": "Paisaje fantástico de un valle boscoso",
+    "gallery": [
+      "assets/images/project-forest.svg",
+      "assets/images/project-outpost.svg"
+    ],
+    "tools": [
+      "Environment",
+      "Composition",
+      "Color"
+    ],
+    "year": 2025,
+    "featured": true
+  },
+  {
+    "id": 4,
+    "title": "Little Wanderer",
+    "category": "Character Design",
+    "shortDescription": "Exploración de silueta y personalidad.",
+    "description": "Propuesta de personaje para un universo de aventura. Texto de ejemplo para demostrar la ficha de proyecto.",
+    "cover": "assets/images/project-creature.svg",
+    "coverAlt": "Criatura exploradora fantástica",
+    "gallery": [
+      "assets/images/project-creature.svg",
+      "assets/images/project-guardian.svg"
+    ],
+    "tools": [
+      "Character Design",
+      "Shape Language"
+    ],
+    "year": 2025,
+    "featured": false
+  },
+  {
+    "id": 5,
+    "title": "Relic Studies",
+    "category": "Props & Assets",
+    "shortDescription": "Objetos narrativos y artefactos de otro tiempo.",
+    "description": "Colección de props y objetos con intención narrativa. Reemplazar por descripción y láminas de producción definitivas.",
+    "cover": "assets/images/project-relic.svg",
+    "coverAlt": "Artefacto antiguo conceptual",
+    "gallery": [
+      "assets/images/project-relic.svg",
+      "assets/images/project-outpost.svg"
+    ],
+    "tools": [
+      "Prop Design",
+      "Material Study"
+    ],
+    "year": 2025,
+    "featured": false
+  },
+  {
+    "id": 6,
+    "title": "World Fragments",
+    "category": "Illustration",
+    "shortDescription": "Pequeñas historias dentro de una imagen.",
+    "description": "Ilustraciones exploratorias que combinan narrativa, color y diseño de mundo. Datos de demostración.",
+    "cover": "assets/images/project-world.svg",
+    "coverAlt": "Ilustración de un mundo fantástico",
+    "gallery": [
+      "assets/images/project-world.svg",
+      "assets/images/project-forest.svg"
+    ],
+    "tools": [
+      "Illustration",
+      "Storytelling"
+    ],
+    "year": 2024,
+    "featured": false
+  }
+]
