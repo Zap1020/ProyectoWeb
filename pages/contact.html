@@ -1,32 +1,89 @@
 <!doctype html>
 <html lang="es">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Contacto profesional de Omar Josué Tovar.">
   <title>Contact — Omar Josué Tovar</title>
-  <link rel="stylesheet" href="../css/variables.css"><link rel="stylesheet" href="../css/global.css">
-  <link rel="stylesheet" href="../css/components.css"><link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/responsive.css">
   <link rel="stylesheet" href="../css/contact.css">
-<script defer src="../data/local-data.js"></script>
+
+  <!-- Scripts clásicos: conservan compatibilidad con apertura mediante file:// -->
+  <script defer src="../data/local-data.js"></script>
   <script defer src="../js/shared.js"></script>
+  <script defer src="../js/config/web3forms-config.js"></script>
+  <script defer src="../js/services/web3forms-service.js"></script>
   <script defer src="../js/pages/contact.js"></script>
-  </head>
+</head>
 <body>
-  <a class="skip-link" href="#main">Saltar al contenido</a><header id="site-header"></header>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <header id="site-header"></header>
+
   <main id="main" class="page-shell content-wrap">
-    <div class="page-heading"><div><p class="eyebrow">LET'S TALK / 03</p><h1>Make something<br>meaningful<span class="accent">.</span></h1></div><p>¿Tienes una idea, proyecto o colaboración en mente? Me encantará conocerla.</p></div>
+    <div class="page-heading">
+      <div>
+        <p class="eyebrow">LET'S TALK / 03</p>
+        <h1>Make something<br>meaningful<span class="accent">.</span></h1>
+      </div>
+      <p>¿Tienes una idea, proyecto o colaboración en mente? Me encantará conocerla.</p>
+    </div>
+
     <section class="contact-layout">
-      <div class="contact-card pixel-panel"><p class="eyebrow">NEW TRANSMISSION</p><h2>Cuéntame tu proyecto.</h2><p>Completa el formulario de prueba o utiliza directamente mis canales de contacto.</p>
+      <div class="contact-card pixel-panel">
+        <p class="eyebrow">NEW TRANSMISSION</p>
+        <h2>Cuéntame tu proyecto.</h2>
+        <p>Completa el formulario y recibiré tu mensaje directamente por correo.</p>
+
         <form id="contact-form" novalidate>
-          <label for="name">Nombre</label><input id="name" name="name" autocomplete="name" required minlength="2" placeholder="Tu nombre">
-          <label for="email">Correo electrónico</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="hola@ejemplo.com">
-          <label for="message">Mensaje</label><textarea id="message" name="message" rows="5" required minlength="10" placeholder="Hablemos de tu idea…"></textarea>
-          <button class="button button-primary" type="submit">Preparar mensaje <span aria-hidden="true">↗</span></button>
-          <p class="form-feedback" id="form-feedback" role="status"></p>
+          <label for="name">Nombre</label>
+          <input id="name" name="name" type="text" autocomplete="name"
+                 required minlength="2" maxlength="80" placeholder="Tu nombre">
+
+          <label for="email">Correo electrónico</label>
+          <input id="email" name="email" type="email" autocomplete="email"
+                 required maxlength="120" placeholder="hola@ejemplo.com">
+
+          <label for="message">Mensaje</label>
+          <textarea id="message" name="message" rows="5"
+                    required minlength="10" maxlength="3000"
+                    placeholder="Hablemos de tu idea…"></textarea>
+
+          <!-- Honeypot adicional. Debe permanecer vacío e invisible para personas. -->
+          <div class="hp-field" aria-hidden="true">
+            <label for="website">No completar este campo</label>
+            <input id="website" name="botcheck" type="checkbox" tabindex="-1" autocomplete="off">
+          </div>
+
+          <!-- hCaptcha es la opción CAPTCHA incluida en el plan gratuito. -->
+          <div class="captcha-block">
+            <p class="captcha-label">VERIFICACIÓN ANTI-SPAM</p>
+            <div class="h-captcha" data-captcha="true" data-lang="es" data-theme="dark"></div>
+            <p class="captcha-help">Completa la verificación para poder enviar el mensaje.</p>
+          </div>
+
+          <button class="button button-primary" id="contact-submit" type="submit">
+            Enviar mensaje <span aria-hidden="true">↗</span>
+          </button>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
         </form>
       </div>
-      <aside class="contact-aside"><div class="contact-orbit" aria-hidden="true"><span>✳</span><span>✦</span><span>✳</span></div><p class="eyebrow">DIRECT CHANNELS</p><h3>También puedes encontrarme aquí.</h3><div id="contact-links" class="contact-links"></div><p class="small-note">El formulario está preparado como interfaz. Para recibir mensajes será necesario conectar un backend o proveedor de formularios.</p></aside>
+
+      <aside class="contact-aside">
+        <div class="contact-orbit" aria-hidden="true"><span>✳</span><span>✦</span><span>✳</span></div>
+        <p class="eyebrow">DIRECT CHANNELS</p>
+        <h3>También puedes encontrarme aquí.</h3>
+        <div id="contact-links" class="contact-links"></div>
+        <p class="small-note">Los mensajes de este formulario se procesan mediante Web3Forms. No adjuntes información sensible.</p>
+      </aside>
     </section>
-  </main><footer id="site-footer"></footer>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <!-- Web3Forms carga el widget hCaptcha gratuito. -->
+  <script src="https://web3forms.com/client/script.js" async defer></script>
 </body>
 </html>

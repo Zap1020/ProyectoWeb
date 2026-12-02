@@ -26,3 +26,20 @@ Las imágenes públicas de Supabase Storage se cargan como imágenes remotas med
 
 ## Limitación importante
 No es posible cargar automáticamente un archivo `.json` local usando `fetch()` desde `file://` en los navegadores modernos. Por eso esta versión usa un archivo JavaScript de datos. Si más adelante se publica en un hosting, se puede volver a activar la lectura de JSON/API mediante un servicio.
+
+
+## Formulario de contacto — Web3Forms (plan gratuito)
+
+1. Crea un formulario y verifica tu correo en https://web3forms.com/.
+2. Copia el Access Key que Web3Forms te entrega.
+3. Pégalo en `js/config/web3forms-config.js`, reemplazando `PEGA_AQUI_TU_WEB3FORMS_ACCESS_KEY`.
+4. En el dashboard de Web3Forms, abre ese formulario y activa **hCaptcha** como protección anti-spam.
+5. Abre `index.html` o `pages/contact.html` directamente y prueba el formulario con conexión a Internet.
+
+La integración utiliza el endpoint `https://api.web3forms.com/submit` desde el navegador, el formato JSON y el token hCaptcha. También conserva el honeypot `botcheck`, validación HTML, límites de longitud y bloqueo del botón durante el envío.
+
+**Plan gratuito:** Web3Forms muestra actualmente 250 envíos mensuales, protección anti-spam avanzada e integración hCaptcha en Free. reCAPTCHA v3, Cloudflare Turnstile, restricción de dominios, archivos adjuntos y webhooks figuran como funciones de pago. Consulta siempre el pricing vigente.
+
+**Seguridad:** el Access Key de Web3Forms es una clave pública de formulario, no una contraseña. No pongas aquí claves secretas, credenciales de Supabase ni `service_role`. La protección principal del CAPTCHA debe activarse también en el dashboard; añadir el widget visual por sí solo no obliga al servidor a rechazar envíos sin CAPTCHA. El honeypot es una capa secundaria, no reemplaza hCaptcha.
+
+El envío necesita Internet y el formulario no puede enviar mensajes si se abre sin conexión. Si el CAPTCHA no aparece al abrir el sitio con `file://`, prueba desde otro navegador o con un servidor local para diagnosticar el proveedor del widget; no se debe quitar la validación del token para “arreglarlo”.
