@@ -164,6 +164,79 @@ window.PORTFOLIO_DATA = {
       "featured": true
     },
 
+    {
+      "id": 10,
+      "title": "Explicación de Ataques Orbitales",
+      "category": "ilustraciones",
+      "shortDescription": "Representación del fucionamiento de un Ataque Orbital.",
+      "description": "Diagrama que muestra y explica cómo es el funcionamiento y explicación de Ataques Orbitales de un solo disparo",
+      "cover": "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Ilustraciones/0SD.png",
+      "coverAlt": "Ilustración Orbital",
+      "gallery": [
+        "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Ilustraciones/0SD.png",
+      ],
+      "tools": [
+        "Photoshop",
+      ],
+      "year": 2025,
+      "featured": true
+    },
+
+    {
+      "id": 11,
+      "title": "Explicación del Caminante Orbital",
+      "category": "ilustraciones",
+      "shortDescription": "Representación del fucionamiento del Caminante Orbital.",
+      "description": "Diagrama que muestra y explica cómo es el funcionamiento y explicación del Ataque de Caminante Orbital",
+      "cover": "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Ilustraciones/10DCO.png",
+      "coverAlt": "Ilustración Caminante",
+      "gallery": [
+        "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Ilustraciones/10DCO.png",
+      ],
+      "tools": [
+        "Photoshop",
+      ],
+      "year": 2025,
+      "featured": true
+    },
+
+    {
+      "id": 12,
+      "title": "Explicación de Águila de 500Kg",
+      "category": "ilustraciones",
+      "shortDescription": "Representación del fucionamiento de un Ataque de Águila de 500Kg.",
+      "description": "Diagrama que muestra y explica cómo es el funcionamiento y explicación del Ataque de Águila de 500Kg",
+      "cover": "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Ilustraciones/7Aguila5002.jpg",
+      "coverAlt": "Ilustración Águila",
+      "gallery": [
+        "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Ilustraciones/7Aguila5002.jpg",
+      ],
+      "tools": [
+        "Photoshop",
+      ],
+      "year": 2025,
+      "featured": true
+    },
+
+    {
+      "id": 13,
+      "title": "Helldivers 2: Squid Attack",
+      "category": "juegos publicados",
+      "shortDescription": "Videojuego basado en Helldivers.",
+      "description": "Diagrama que muestra y explica cómo es el funcionamiento y explicación del Ataque de Águila de 500Kg",
+      "cover": "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Juegos%20Publicados/CS5jD_.png",
+      "coverAlt": "Ilustración Águila",
+      "gallery": [
+        "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Juegos%20Publicados/CS5jD_.png",
+      ],
+      "tools": [
+        "Photoshop",
+        "Aseprite",
+        "Visual Studio 2022",
+      ],
+      "year": 2025,
+      "featured": true
+    },    
 
     {
       "id": 100,
@@ -189,7 +262,7 @@ window.PORTFOLIO_DATA = {
     "headline": "Construyo mundos a través de mi imaginación.",
     "intro": "Soy Omar Josué Tovar, artista visual interesado en crear personajes, escenarios y universos con identidad propia.",
     "bio": "Este espacio reúne exploraciones de concept art y visual development. La biografía, experiencia y especialidades de esta plantilla son contenido placeholder: reemplázalos por tu trayectoria, enfoque artístico y proceso real.",
-    "portrait": "assets/images/profile-avatar.svg",
+    "portrait": "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/148413_HqqDvSAP2.png",
     "location": "México",
     "availability": "Open to projects",
     "skills": [
