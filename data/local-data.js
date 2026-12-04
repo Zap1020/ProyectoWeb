@@ -3,17 +3,17 @@ window.PORTFOLIO_DATA = {
   "projects": [
     {
       "id": 1,
-      "title": "The Last Outpost",
+      "title": "Lanzallamas",
       "category": "modelado y esculpido",
-      "shortDescription": "Un refugio al borde de un mundo desconocido.",
-      "description": "Exploración de un asentamiento remoto construido entre formaciones rocosas. Proyecto placeholder para sustituir por una descripción real del proceso, narrativa y decisiones de diseño.",
-      "cover": "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/7Aguila5002.jpg",
-      "coverAlt": "Imagen del proyecto The Last Outpost",
+      "shortDescription": "Prompt realizado con ZModeler.",
+      "description": "Dispositivo lanzallamas para colocar sobre dron de seguimiento.",
+      "cover": "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Modelado%20y%20Esculpido/Fuego.png",
+      "coverAlt": "Lanzallamas",
       "gallery": [
-        "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/7Aguila5002.jpg"
+        "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Modelado%20y%20Esculpido/Fuego.png"
       ],
       "tools": [
-        "Photoshop",
+        "ZBrush",
         "Visual Development",
         "Color Script"
       ],
