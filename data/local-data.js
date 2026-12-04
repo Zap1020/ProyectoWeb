@@ -518,8 +518,11 @@ window.PORTFOLIO_DATA = {
     "tools": [
       "Photoshop",
       "Blender",
-      "Procreate",
-      "Visual research"
+      "Autodesk Maya",
+      "ZBrush",
+      "TyranoBuilder",
+      "Aseprite",
+      "Visual Studio Code/2022"
     ],
     "links": [
       {
@@ -529,12 +532,12 @@ window.PORTFOLIO_DATA = {
       },
       {
         "label": "Instagram",
-        "url": "https://www.instagram.com/",
+        "url": "https://www.instagram.com/j0shu3b",
         "external": true
       },
       {
         "label": "Email",
-        "url": "mailto:hola@ejemplo.com",
+        "url": "zap1020@amerike.edu.mx",
         "external": false
       }
     ]
