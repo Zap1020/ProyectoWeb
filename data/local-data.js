@@ -411,6 +411,91 @@ window.PORTFOLIO_DATA = {
       "featured": true
     },  
 
+    {
+      "id": 24,
+      "title": "Elevated Overseer",
+      "category": "pixel art",
+      "shortDescription": "Sprite realizado con Aseprite",
+      "description": "Enemigo creado en pixel art para el videojuego Helldivers 2: Squid Attack.",
+      "cover": "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/PixelArt/HQEOverseerPA.gif",
+      "coverAlt": "Sprite EOverseer",
+      "gallery": [
+        "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/PixelArt/HQEOverseerPA.gif"
+      ],
+      "tools": [
+        "Aseprite",
+      ],
+      "featured": true
+    }, 
+    
+    {
+      "id": 25,
+      "title": "Overseer",
+      "category": "pixel art",
+      "shortDescription": "Sprite realizado con Aseprite",
+      "description": "Enemigo creado en pixel art para el videojuego Helldivers 2: Squid Attack.",
+      "cover": "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/PixelArt/HQOverseerPA.gif",
+      "coverAlt": "Sprite Overseer",
+      "gallery": [
+        "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/PixelArt/HQOverseerPA.gif"
+      ],
+      "tools": [
+        "Aseprite",
+      ],
+      "featured": true
+    },  
+    
+    {
+      "id": 26,
+      "title": "Voteless",
+      "category": "pixel art",
+      "shortDescription": "Sprite realizado con Aseprite",
+      "description": "Enemigo creado en pixel art para el videojuego Helldivers 2: Squid Attack.",
+      "cover": "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/PixelArt/HQVotelessPA.gif",
+      "coverAlt": "Sprite Voteless",
+      "gallery": [
+        "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/PixelArt/HQVotelessPA.gif"
+      ],
+      "tools": [
+        "Aseprite",
+      ],
+      "featured": true
+    },  
+    
+    {
+      "id": 27,
+      "title": "Keket",
+      "category": "pixel art",
+      "shortDescription": "Sprite realizado con Aseprite",
+      "description": "Personaje creado en pixel art para el proyecto conjunto Nine Lives Below.",
+      "cover": "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/PixelArt/Keket_Run.gif",
+      "coverAlt": "Sprite Keket",
+      "gallery": [
+        "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/PixelArt/Keket_Run.gif"
+      ],
+      "tools": [
+        "Aseprite",
+      ],
+      "featured": true
+    },  
+    
+    {
+      "id": 28,
+      "title": "Oveeeeja",
+      "category": "pixel art",
+      "shortDescription": "Sprite realizado con Aseprite",
+      "description": "Personaje creado en pixel art para el proyecto conjunto Nine Lives Below.",
+      "cover": "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/PixelArt/Oveja_Walk.gif",
+      "coverAlt": "Sprite EOverseer",
+      "gallery": [
+        "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/PixelArt/Oveja_Walk.gif"
+      ],
+      "tools": [
+        "Aseprite",
+      ],
+      "featured": true
+    },      
+
   ],
   "profile": {
     "name": "Omar Josué Tovar Trujillo",
