@@ -225,7 +225,7 @@ window.PORTFOLIO_DATA = {
       "shortDescription": "Videojuego basado en Helldivers.",
       "description": "Situado en el universo de Helldivers, eres un miembro de la elite de la SuperTierra, donde debes proteger una base en Marte contra los Iluminados mientras se realiza una evacuación. Enlace al juego: https://joshu3b.itch.io/helldivers-2-squids-attack",
       "cover": "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Juegos%20Publicados/CS5jD_.png",
-      "coverAlt": "Ilustración Águila",
+      "coverAlt": "Juego Helldivers",
       "gallery": [
         "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Juegos%20Publicados/CS5jD_.png",
       ],
@@ -239,13 +239,32 @@ window.PORTFOLIO_DATA = {
     },    
 
     {
-      "id": 100,
+      "id": 14,
+      "title": "Detrás de tu camino",
+      "category": "juegos publicados",
+      "shortDescription": "Proyecto de novela visual.",
+      "description": "Abdiel, un joven estudiante, se reencuentra con una antigua amiga de la infancia. Se propone a si mismo invitarla al baile de graduación. Enlace al juego: https://joshu3b.itch.io/detras-de-tu-camino",
+      "cover": "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Juegos%20Publicados/fwhU1z.png",
+      "coverAlt": "Juego Novela",
+      "gallery": [
+        "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Juegos%20Publicados/fwhU1z.png",
+      ],
+      "tools": [
+        "Photoshop",
+        "TyranoBuilder",
+      ],
+      "year": 2025,
+      "featured": true
+    },    
+
+    {
+      "id": 15,
       "title": "Lanzallamas",
       "category": "modelado y esculpido",
       "shortDescription": "Asset realizado con ZModeler.",
       "description": "Dispositivo lanzallamas para colocar sobre dron de seguimiento.",
       "cover": "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Modelado%20y%20Esculpido/Fuego.png",
-      "coverAlt": "Lanzallamas",
+      "coverAlt": "Esculpido Lanzallamas",
       "gallery": [
         "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Modelado%20y%20Esculpido/Fuego.png"
       ],
@@ -254,7 +273,144 @@ window.PORTFOLIO_DATA = {
       ],
       "featured": true
     },
+
+    {
+      "id": 16,
+      "title": "Gene Gatovik",
+      "category": "modelado y esculpido",
+      "shortDescription": "Asset realizado con Autodesk Maya.",
+      "description": "Versión felina de Gene Takavic, identidad falsa de Saul Goodman.",
+      "cover": "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Modelado%20y%20Esculpido/GeneGatovikRemake.png",
+      "coverAlt": "Modelado Gene",
+      "gallery": [
+        "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Modelado%20y%20Esculpido/GeneGatovikRemake.png"
+      ],
+      "tools": [
+        "Autodesk Maya",
+      ],
+      "featured": true
+    },   
     
+    {
+      "id": 17,
+      "title": "Muerte",
+      "category": "modelado y esculpido",
+      "shortDescription": "Asset realizado con ZBrush.",
+      "description": "Muerte, villano principal de El Gato con Botas: Último Deseo.",
+      "cover": "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Modelado%20y%20Esculpido/Muerte.jpg",
+      "coverAlt": "Esculpido Muerte",
+      "gallery": [
+        "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Modelado%20y%20Esculpido/Muerte.jpg"
+      ],
+      "tools": [
+        "ZBrush",
+      ],
+      "featured": true
+    },       
+
+    {
+      "id": 18,
+      "title": "Estación Liminal",
+      "category": "modelado y esculpido",
+      "shortDescription": "Escenario basado en estación de la Linea 1.",
+      "description": "Proyecto realizado para testeo de Iluminación y escenario para un futuro videojuego.",
+      "cover": "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Modelado%20y%20Esculpido/Render3.jpg",
+      "coverAlt": "Modelado Estación",
+      "gallery": [
+        "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Modelado%20y%20Esculpido/Render3.jpg"
+      ],
+      "tools": [
+        "Autodesk Maya",
+      ],
+      "featured": true
+    },  
+    
+    {
+      "id": 19,
+      "title": "Super Scott",
+      "category": "modelado y esculpido",
+      "shortDescription": "Personaje animado esculpido en ZBrush.",
+      "description": "Super Scott, villano principal de la serie Heroes Inside.",
+      "cover": "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Modelado%20y%20Esculpido/Scott.jpg",
+      "coverAlt": "Esculpido Scott",
+      "gallery": [
+        "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Modelado%20y%20Esculpido/Scott.jpg"
+      ],
+      "tools": [
+        "ZBrush",
+      ],
+      "featured": true
+    },   
+    
+    {
+      "id": 20,
+      "title": "Leviatán (Heldivers 2)",
+      "category": "modelado y esculpido",
+      "shortDescription": "Modelo realizado en Autodesk 3ds Max",
+      "description": "Asset low poly inspirado en el enemigo Leviatán del videojuego Helldivers 2.",
+      "cover": "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Modelado%20y%20Esculpido/Screenshot1.png",
+      "coverAlt": "Esculpido Muerte",
+      "gallery": [
+        "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Modelado%20y%20Esculpido/Screenshot1.png"
+      ],
+      "tools": [
+        "Autodesk 3ds Max",
+        "Adobe Substance Painter",
+      ],
+      "featured": true
+    }, 
+    
+    {
+      "id": 21,
+      "title": "Agencia de Viajes",
+      "category": "paginas web",
+      "shortDescription": "Página realizada en Visual Studio Code",
+      "description": "Proyecto de página web realizado para ofrecer una agencia de viajes.",
+      "cover": "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Paginas%20Web/Agencia.jpg",
+      "coverAlt": "Página Agencia",
+      "gallery": [
+        "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Paginas%20Web/Agencia.jpg"
+      ],
+      "tools": [
+        "Visual Studio Code",
+      ],
+      "featured": true
+    },    
+    
+    {
+      "id": 22,
+      "title": "Test de Personalidad",
+      "category": "paginas web",
+      "shortDescription": "Página realizada en Visual Studio Code",
+      "description": "Proyecto de test de personalidad basado en el universo de Helldivers 2.",
+      "cover": "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Paginas%20Web/Test.jpg",
+      "coverAlt": "Página Test",
+      "gallery": [
+        "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Paginas%20Web/Test.jpg"
+      ],
+      "tools": [
+        "Visual Studio Code",
+      ],
+      "featured": true
+    },
+    
+        {
+      "id": 23,
+      "title": "Página de tienda Online",
+      "category": "paginas web",
+      "shortDescription": "Página realizada en Visual Studio Code",
+      "description": "Proyecto enfocado en la creación de una tienda online basada en el universo de Helldivers 2.",
+      "cover": "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Paginas%20Web/Tienda.jpg",
+      "coverAlt": "Página Tienda",
+      "gallery": [
+        "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Paginas%20Web/Tienda.jpg"
+      ],
+      "tools": [
+        "Visual Studio Code",
+      ],
+      "featured": true
+    },  
+
   ],
   "profile": {
     "name": "Omar Josué Tovar Trujillo",
