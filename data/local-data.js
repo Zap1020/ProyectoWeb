@@ -4,7 +4,7 @@ window.PORTFOLIO_DATA = {
     {
       "id": 1,
       "title": "The Last Outpost",
-      "category": "Environment Design",
+      "category": "modelado y esculpido",
       "shortDescription": "Un refugio al borde de un mundo desconocido.",
       "description": "Exploración de un asentamiento remoto construido entre formaciones rocosas. Proyecto placeholder para sustituir por una descripción real del proceso, narrativa y decisiones de diseño.",
       "cover": "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/7Aguila5002.jpg",
@@ -23,7 +23,7 @@ window.PORTFOLIO_DATA = {
     {
       "id": 2,
       "title": "Moss Guardian",
-      "category": "Character Design",
+      "category": "character design",
       "shortDescription": "Diseño de personaje inspirado en la naturaleza.",
       "description": "Desarrollo de silueta, lenguaje de formas y exploración de materiales para un guardián del bosque. Contenido demostrativo editable.",
       "cover": "assets/images/project-guardian.svg",
@@ -43,7 +43,7 @@ window.PORTFOLIO_DATA = {
     {
       "id": 3,
       "title": "Forgotten Valley",
-      "category": "Visual Development",
+      "category": "ilustraciones",
       "shortDescription": "Una atmósfera entre la calma y el misterio.",
       "description": "Estudio de composición, iluminación y atmósfera para un escenario narrativo. Sustituir con imágenes finales y proceso real.",
       "cover": "assets/images/project-forest.svg",
@@ -63,7 +63,7 @@ window.PORTFOLIO_DATA = {
     {
       "id": 4,
       "title": "Little Wanderer",
-      "category": "Character Design",
+      "category": "character design",
       "shortDescription": "Exploración de silueta y personalidad.",
       "description": "Propuesta de personaje para un universo de aventura. Texto de ejemplo para demostrar la ficha de proyecto.",
       "cover": "assets/images/project-creature.svg",
@@ -82,7 +82,7 @@ window.PORTFOLIO_DATA = {
     {
       "id": 5,
       "title": "Relic Studies",
-      "category": "Props & Assets",
+      "category": "modelado y esculpido",
       "shortDescription": "Objetos narrativos y artefactos de otro tiempo.",
       "description": "Colección de props y objetos con intención narrativa. Reemplazar por descripción y láminas de producción definitivas.",
       "cover": "assets/images/project-relic.svg",
@@ -101,7 +101,7 @@ window.PORTFOLIO_DATA = {
     {
       "id": 6,
       "title": "World Fragments",
-      "category": "Illustration",
+      "category": "ilustraciones",
       "shortDescription": "Pequeñas historias dentro de una imagen.",
       "description": "Ilustraciones exploratorias que combinan narrativa, color y diseño de mundo. Datos de demostración.",
       "cover": "assets/images/project-world.svg",
@@ -115,6 +115,82 @@ window.PORTFOLIO_DATA = {
         "Storytelling"
       ],
       "year": 2024,
+      "featured": false
+    },
+    {
+      "id": 7,
+      "title": "Neon Alley — Pixel Study",
+      "category": "pixel art",
+      "shortDescription": "Escena pixel art de una calle nocturna llena de color.",
+      "description": "Proyecto placeholder de pixel art: composición por tiles, paleta limitada y estudio de iluminación para un entorno urbano. Sustituye esta ficha por tu trabajo y proceso reales.",
+      "cover": "assets/images/project-world.svg",
+      "coverAlt": "Placeholder de escena pixel art nocturna",
+      "gallery": [
+        "assets/images/project-world.svg"
+      ],
+      "tools": [
+        "Aseprite",
+        "Pixel Art",
+        "Color Palette"
+      ],
+      "year": 2026,
+      "featured": false
+    },
+    {
+      "id": 8,
+      "title": "Visual Remix",
+      "category": "ediciones",
+      "shortDescription": "Exploración de edición, ritmo visual y tratamiento de imagen.",
+      "description": "Proyecto placeholder para mostrar trabajos de edición. Añade aquí fotogramas, secuencias o comparativas del proceso final.",
+      "cover": "assets/images/project-forest.svg",
+      "coverAlt": "Placeholder visual para edición",
+      "gallery": [
+        "assets/images/project-forest.svg"
+      ],
+      "tools": [
+        "Edición",
+        "Composición",
+        "Postproducción"
+      ],
+      "year": 2026,
+      "featured": false
+    },
+    {
+      "id": 9,
+      "title": "Personal Portfolio — Web Concept",
+      "category": "paginas web",
+      "shortDescription": "Diseño y desarrollo de una experiencia web personal.",
+      "description": "Proyecto placeholder de página web: estructura, dirección visual, interacción y diseño responsive. Reemplaza esta ficha con capturas y detalles de tu sitio publicado.",
+      "cover": "assets/images/project-outpost.svg",
+      "coverAlt": "Placeholder de diseño web",
+      "gallery": [
+        "assets/images/project-outpost.svg"
+      ],
+      "tools": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "year": 2026,
+      "featured": false
+    },
+    {
+      "id": 10,
+      "title": "Tiny Worlds — Game Prototype",
+      "category": "juegos publicados",
+      "shortDescription": "Concepto de videojuego listo para presentar y publicar.",
+      "description": "Proyecto placeholder para un videojuego publicado. Añade enlace de descarga o tienda, plataformas, tráiler e imágenes reales del juego.",
+      "cover": "assets/images/project-relic.svg",
+      "coverAlt": "Placeholder de videojuego",
+      "gallery": [
+        "assets/images/project-relic.svg"
+      ],
+      "tools": [
+        "Game Design",
+        "Visual Development",
+        "Publishing"
+      ],
+      "year": 2026,
       "featured": false
     }
   ],
@@ -184,10 +260,12 @@ window.PORTFOLIO_DATA = {
     }
   ],
   "categories": [
-    "Environment Design",
-    "Character Design",
-    "Visual Development",
-    "Props & Assets",
-    "Illustration"
+    "character design",
+    "ilustraciones",
+    "pixel art",
+    "ediciones",
+    "modelado y esculpido",
+    "paginas web",
+    "juegos publicados"
   ]
 };
