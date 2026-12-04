@@ -223,7 +223,7 @@ window.PORTFOLIO_DATA = {
       "title": "Helldivers 2: Squid Attack",
       "category": "juegos publicados",
       "shortDescription": "Videojuego basado en Helldivers.",
-      "description": "Diagrama que muestra y explica cómo es el funcionamiento y explicación del Ataque de Águila de 500Kg",
+      "description": "Situado en el universo de Helldivers, eres un miembro de la elite de la SuperTierra, donde debes proteger una base en Marte contra los Iluminados mientras se realiza una evacuación. Enlace al juego: https://joshu3b.itch.io/helldivers-2-squids-attack",
       "cover": "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Juegos%20Publicados/CS5jD_.png",
       "coverAlt": "Ilustración Águila",
       "gallery": [
