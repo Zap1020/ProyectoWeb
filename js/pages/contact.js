@@ -4,7 +4,7 @@
 
   const P = window.Portfolio;
   if (!P) return;
-
+  window.PORTFOLIO_READY.then(() => {
   P.renderHeader("../");
   P.renderFooter("../");
 
@@ -83,4 +83,5 @@
       setSending(false);
     }
   });
+  }).catch(() => { const host=document.querySelector("#contact-links"); if(host)host.textContent="No se pudieron cargar los datos. Inicia el proyecto con Live Server."; });
 })();
