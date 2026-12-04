@@ -5,11 +5,25 @@
 <!-- window --> <rect x="460" y="120" width="690" height="420" fill="#20162f" stroke="#17101f" stroke-width="18"/><rect x="480" y="140" width="650" height="380" fill="#5170fc"/><rect x="480" y="140" width="650" height="200" fill="#8d9dfd"/>
 <path d="M480 340L590 270 700 340 810 245 930 340 1030 260 1130 340V520H480Z" fill="#5b477b"/><path d="M480 430L610 350 730 430 860 330 1000 420 1130 360V520H480Z" fill="#302443"/>
 <path d="M480 480H1130V520H480Z" fill="#20162f"/><path d="M795 140V520M480 330H1130" stroke="#20162f" stroke-width="18"/>
+<!-- framed self-portrait on the right wall: ABOUT destination -->
+<rect x="1280" y="220" width="210" height="270" fill="#20162f" stroke="#a890d9" stroke-width="16"/>
+<rect x="1300" y="240" width="170" height="230" fill="#5170fc"/>
+<!-- simple stylized portrait silhouette -->
+<rect x="1315" y="255" width="140" height="200" fill="#8d9dfd"/>
+<path d="M1330 455V420Q1330 385 1360 375L1385 365L1410 375Q1440 385 1440 420V455Z" fill="#302443"/>
+<path d="M1360 375L1375 405L1390 375" fill="#a890d9"/>
+<ellipse cx="1385" cy="325" rx="39" ry="48" fill="#f2edf8"/>
+<path d="M1347 322Q1345 276 1385 276Q1427 276 1424 324L1412 308Q1390 298 1362 310Z" fill="#302443"/>
+<rect x="1374" y="365" width="22" height="18" fill="#f2edf8"/>
 <!-- shelf --> <rect x="100" y="220" width="240" height="22" fill="#a890d9"/><rect x="120" y="160" width="55" height="60" fill="#5170fc"/><rect x="190" y="175" width="90" height="45" fill="#f5f5f5"/>
 <!-- desk --> <rect x="330" y="610" width="850" height="30" fill="#a890d9"/><rect x="370" y="640" width="34" height="260" fill="#302443"/><rect x="1100" y="640" width="34" height="260" fill="#302443"/>
 <!-- monitor --> <rect x="650" y="430" width="260" height="180" fill="#20162f" stroke="#a890d9" stroke-width="12"/><rect x="670" y="450" width="220" height="125" fill="#f5f5f5"/><rect x="690" y="470" width="180" height="85" fill="#5170fc"/><path d="M740 555L810 490 855 555Z" fill="#a890d9"/><rect x="760" y="610" width="45" height="40" fill="#20162f"/>
+<!-- vintage landline telephone on the desk, beside the monitor -->
+<path d="M946 584Q946 566 966 566H1038Q1058 566 1058 584V612H946Z" fill="#302443" stroke="#20162f" stroke-width="8"/>
+<rect x="955" y="570" width="94" height="22" rx="8" fill="#a890d9"/>
+<path d="M952 565Q946 540 966 532L982 528Q1002 524 1008 543L1011 552L991 560L985 548Q978 544 973 553L972 566Z" fill="#f5f5f5" stroke="#20162f" stroke-width="6"/>
+<circle cx="972" cy="600" r="5" fill="#5170fc"/><circle cx="990" cy="600" r="5" fill="#5170fc"/><circle cx="1008" cy="600" r="5" fill="#5170fc"/><circle cx="1026" cy="600" r="5" fill="#5170fc"/>
 <!-- tablet / sketch --> <rect x="470" y="520" width="115" height="90" fill="#20162f"/><rect x="480" y="530" width="95" height="70" fill="#f5f5f5"/><path d="M490 585L520 550 540 575 560 545" stroke="#5170fc" stroke-width="8" fill="none"/>
-<!-- arcade --> <path d="M1240 360H1460V800H1240Z" fill="#a890d9" stroke="#20162f" stroke-width="14"/><rect x="1260" y="390" width="180" height="250" fill="#20162f"/><rect x="1275" y="410" width="150" height="190" fill="#5170fc"/><path d="M1290 570L1340 470 1405 570Z" fill="#f5f5f5"/><rect x="1270" y="660" width="160" height="50" fill="#302443"/><circle cx="1310" cy="685" r="10" fill="#a890d9"/><circle cx="1360" cy="685" r="10" fill="#5170fc"/>
 <!-- plant --> <rect x="190" y="540" width="80" height="75" fill="#20162f"/><path d="M230 540V430M230 480L180 450M230 500L285 450" stroke="#a890d9" stroke-width="18"/>
 <!-- floor details --> <path d="M0 800H1600" stroke="#a890d9" stroke-width="8"/><rect x="600" y="760" width="350" height="140" fill="#20162f"/><rect x="620" y="780" width="310" height="120" fill="#302443"/>
 </svg>
