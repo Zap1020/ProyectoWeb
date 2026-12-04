@@ -1,14 +1,14 @@
 [
   {
     "id": 1,
-    "title": "The Last Outpost",
+    "title": "Lanzallamas",
     "category": "modelado y esculpido",
-    "shortDescription": "Un refugio al borde de un mundo desconocido.",
+    "shortDescription": "Prompt realizado con ZModeler.",
     "description": "Exploración de un asentamiento remoto construido entre formaciones rocosas. Proyecto placeholder para sustituir por una descripción real del proceso, narrativa y decisiones de diseño.",
-    "cover": "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/7Aguila5002.jpg",
+    "cover": "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Modelado%20y%20Esculpido/Fuego.png",
     "coverAlt": "Imagen del proyecto The Last Outpost",
     "gallery": [
-      "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/7Aguila5002.jpg"
+      "https://ngsaezzgrlvgovzyddys.supabase.co/storage/v1/object/public/Proyectos/Modelado%20y%20Esculpido/Fuego.png"
     ],
     "tools": [
       "Photoshop",
@@ -18,6 +18,7 @@
     "year": 2026,
     "featured": true
   },
+
   {
     "id": 2,
     "title": "Moss Guardian",
@@ -38,6 +39,7 @@
     "year": 2026,
     "featured": true
   },
+
   {
     "id": 3,
     "title": "Forgotten Valley",
@@ -58,6 +60,7 @@
     "year": 2025,
     "featured": true
   },
+
   {
     "id": 4,
     "title": "Little Wanderer",
@@ -77,6 +80,7 @@
     "year": 2025,
     "featured": false
   },
+
   {
     "id": 5,
     "title": "Relic Studies",
@@ -96,6 +100,7 @@
     "year": 2025,
     "featured": false
   },
+
   {
     "id": 6,
     "title": "World Fragments",
